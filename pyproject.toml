@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ttd-memscan"
+version = "0.1.0"
+description = "Search arbitrary 1-8 byte values in WinDbg TTD recordings by combining VMMap + runtime allocations."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "ttd-memscan contributors" }
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://example.invalid/ttd-memscan"
+Source = "https://example.invalid/ttd-memscan"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ttd_memscan*"]
+
